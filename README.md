@@ -118,11 +118,6 @@ arbitrary application code or promise that a storage operation always completes.
 
 ## Build
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 Visual Studio 2022 Desktop C++, CMake and Windows SDK on x64 are sufficient for
 the public source; no WDK or kernel-source build is required.
